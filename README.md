@@ -20,6 +20,8 @@
 
 ## 🛠 주요 업무 사례
 
+> 📂 상세 분석 문서: **[troubleshooting 저장소](https://github.com/beenlee1999/troubleshooting)**
+
 | 사례 | 내용 | 키워드 |
 |---|---|---|
 | **배포 스크립트 검증·고도화** | Git 계정 변경으로 멈춘 고객사 자동 업데이트. 약 2,000곳 일괄 적용 전 테스트베드에서 검증해 문제 6건의 원인을 찾아 반영 | Kubernetes · ArgoCD · Helm · GitLab · Bash |
